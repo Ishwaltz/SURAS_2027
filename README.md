@@ -1,7 +1,5 @@
 # Reset heading and multi-waypoint AUV navigation
 
-Research code and development evidence for Khushi Mhamane’s SURAS 2027 paper.
-
 **Research question.** How does initial heading diversity affect soft actor–critic (SAC) route completion under different training arrangements, and do the resulting controllers offer useful operating advantages over conventional guidance?
 
 In the simulated nine-waypoint benchmark, increasing the reset heading range for single-goal training raised mean route completion from **14.11% to 97.98%** across the five widths at 1 million decisions. The narrow arm still captured the near-aligned first waypoint in **99.93%** of attempts. Its losses were concentrated later in the route, where the vehicle entered legs with larger, policy-dependent heading errors. Under full-mission training, the two tested widths achieved **94.95% and 94.85%** at 1 million decisions. Fixed line-of-sight (LOS) guidance and endpoint pursuit each completed **1,536 out of 1,536** development routes. On matched completed routes, fixed LOS used less actuator effort and tracked the assigned path more closely than either full-mission SAC arm.
