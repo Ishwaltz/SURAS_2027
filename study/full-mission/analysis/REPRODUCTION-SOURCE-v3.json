@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-30T16:30:11.056640+00:00",
+  "executed": false,
+  "purpose": "Future reproduction helper with corrected freeze filename only; scientific formulas unchanged from executed/audited v2.",
+  "executed_source": "analyze_v2.py",
+  "executed_sha256": "7e69d7af6243dc14e5ab14b60440973c3cb0b868d46cbb1090179c406c2d8c23",
+  "reproduction_source": "analyze_v3.py",
+  "reproduction_sha256": "ed1efb2e0d7692f3a958ea5d182e6f45a0b004816db7a6bf9c598b78e2837aba"
+}

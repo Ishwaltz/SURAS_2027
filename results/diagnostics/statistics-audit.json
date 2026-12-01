@@ -1,0 +1,598 @@
+{
+  "calibration": [
+    {
+      "family": 0,
+      "name": "completion_means",
+      "critical": 4.0365868532112605,
+      "eligible": 6,
+      "coverage_min": 0.9518,
+      "coverage_max": 0.9938,
+      "coverage_min_exact_99_lower": 0.9481614044880615,
+      "scenarios": [
+        {
+          "name": "heading-1000000",
+          "calibration_quantile": 2.5222609344565248,
+          "coverage": 0.9893,
+          "exact_99_lower": 0.9874827798268626
+        },
+        {
+          "name": "heading-500000",
+          "calibration_quantile": 2.270413986133821,
+          "coverage": 0.9938,
+          "exact_99_lower": 0.9923819427400105
+        },
+        {
+          "name": "rest-1000000",
+          "calibration_quantile": 2.5237638297508207,
+          "coverage": 0.98985,
+          "exact_99_lower": 0.9880761837534209
+        },
+        {
+          "name": "rest-500000",
+          "calibration_quantile": 2.57470511907303,
+          "coverage": 0.982,
+          "exact_99_lower": 0.979690535386041
+        },
+        {
+          "name": "uniform-1000000",
+          "calibration_quantile": 3.695124529345482,
+          "coverage": 0.955,
+          "exact_99_lower": 0.9514739474651748
+        },
+        {
+          "name": "uniform-500000",
+          "calibration_quantile": 4.036586853211407,
+          "coverage": 0.9518,
+          "exact_99_lower": 0.9481614044880615
+        }
+      ]
+    },
+    {
+      "family": 1,
+      "name": "paired_differences",
+      "critical": 3.8472320583854085,
+      "eligible": 9,
+      "coverage_min": 0.9514,
+      "coverage_max": 0.99975,
+      "coverage_min_exact_99_lower": 0.9477476461668601,
+      "scenarios": [
+        {
+          "name": "heading-1000000-minus-500000",
+          "calibration_quantile": 2.256923171916284,
+          "coverage": 0.99205,
+          "exact_99_lower": 0.9904632227137284
+        },
+        {
+          "name": "heading-minus-rest-1000000",
+          "calibration_quantile": 2.465203450657562,
+          "coverage": 0.9872,
+          "exact_99_lower": 0.9852268394829053
+        },
+        {
+          "name": "heading-minus-rest-500000",
+          "calibration_quantile": 2.4524893031752995,
+          "coverage": 0.9797,
+          "exact_99_lower": 0.9772583620985102
+        },
+        {
+          "name": "rest-1000000-minus-500000",
+          "calibration_quantile": 2.0789344342232345,
+          "coverage": 0.99975,
+          "exact_99_lower": 0.999344708669426
+        },
+        {
+          "name": "uniform-1000000-minus-500000",
+          "calibration_quantile": 2.2255042369727915,
+          "coverage": 0.9997,
+          "exact_99_lower": 0.9992716251440044
+        },
+        {
+          "name": "uniform-minus-heading-1000000",
+          "calibration_quantile": 2.18589762184083,
+          "coverage": 0.9997,
+          "exact_99_lower": 0.9992716251440044
+        },
+        {
+          "name": "uniform-minus-heading-500000",
+          "calibration_quantile": 3.8472320583854107,
+          "coverage": 0.9514,
+          "exact_99_lower": 0.9477476461668601
+        },
+        {
+          "name": "uniform-minus-rest-1000000",
+          "calibration_quantile": 2.4784397659565474,
+          "coverage": 0.9885,
+          "exact_99_lower": 0.9866216524559235
+        },
+        {
+          "name": "uniform-minus-rest-500000",
+          "calibration_quantile": 2.4248994302514473,
+          "coverage": 0.98725,
+          "exact_99_lower": 0.985280391149999
+        }
+      ]
+    },
+    {
+      "family": 2,
+      "name": "conditional_gate_capture",
+      "critical": 8.454692233177777,
+      "eligible": 72,
+      "coverage_min": 0.9478,
+      "coverage_max": 1.0,
+      "coverage_min_exact_99_lower": 0.9440267063882999,
+      "scenarios": [
+        {
+          "name": "heading-1000000-bin000-015",
+          "calibration_quantile": 3.820013672896954,
+          "coverage": 0.99695,
+          "exact_99_lower": 0.9959134625636779
+        },
+        {
+          "name": "heading-1000000-bin015-030",
+          "calibration_quantile": 3.1447044250790546,
+          "coverage": 0.997,
+          "exact_99_lower": 0.9959708408735395
+        },
+        {
+          "name": "heading-1000000-bin030-045",
+          "calibration_quantile": 3.7817163627893544,
+          "coverage": 0.99665,
+          "exact_99_lower": 0.9955704052345169
+        },
+        {
+          "name": "heading-1000000-bin045-060",
+          "calibration_quantile": 2.840859590882442,
+          "coverage": 0.99905,
+          "exact_99_lower": 0.998408242843837
+        },
+        {
+          "name": "heading-1000000-bin060-075",
+          "calibration_quantile": 2.881167075518168,
+          "coverage": 0.9966,
+          "exact_99_lower": 0.9955134190410746
+        },
+        {
+          "name": "heading-1000000-bin075-090",
+          "calibration_quantile": 2.6362885198055706,
+          "coverage": 0.99895,
+          "exact_99_lower": 0.9982828356904321
+        },
+        {
+          "name": "heading-1000000-bin090-105",
+          "calibration_quantile": 2.3387859956333847,
+          "coverage": 0.99965,
+          "exact_99_lower": 0.9992001818137197
+        },
+        {
+          "name": "heading-1000000-bin105-120",
+          "calibration_quantile": 2.2439467575843,
+          "coverage": 0.99985,
+          "exact_99_lower": 0.9994978325781716
+        },
+        {
+          "name": "heading-1000000-bin120-135",
+          "calibration_quantile": 2.3750252226541515,
+          "coverage": 0.9985,
+          "exact_99_lower": 0.9977308357967871
+        },
+        {
+          "name": "heading-1000000-bin135-150",
+          "calibration_quantile": 2.132986845543147,
+          "coverage": 0.9998,
+          "exact_99_lower": 0.9994198790231081
+        },
+        {
+          "name": "heading-1000000-bin150-165",
+          "calibration_quantile": 2.2822975321748804,
+          "coverage": 0.9995,
+          "exact_99_lower": 0.9989930214273812
+        },
+        {
+          "name": "heading-1000000-bin165-180",
+          "calibration_quantile": 4.771878801953075,
+          "coverage": 0.99205,
+          "exact_99_lower": 0.9904632227137284
+        },
+        {
+          "name": "heading-500000-bin000-015",
+          "calibration_quantile": 2.2806434070587844,
+          "coverage": 0.9981,
+          "exact_99_lower": 0.9972522153389463
+        },
+        {
+          "name": "heading-500000-bin015-030",
+          "calibration_quantile": 2.8048632448284865,
+          "coverage": 0.99365,
+          "exact_99_lower": 0.9922166016697673
+        },
+        {
+          "name": "heading-500000-bin030-045",
+          "calibration_quantile": 2.766961256400999,
+          "coverage": 0.9846,
+          "exact_99_lower": 0.9824512099520888
+        },
+        {
+          "name": "heading-500000-bin045-060",
+          "calibration_quantile": 2.403122282221979,
+          "coverage": 0.9972,
+          "exact_99_lower": 0.9962009848882047
+        },
+        {
+          "name": "heading-500000-bin060-075",
+          "calibration_quantile": 2.4447006998265497,
+          "coverage": 0.99765,
+          "exact_99_lower": 0.9967229920825531
+        },
+        {
+          "name": "heading-500000-bin075-090",
+          "calibration_quantile": 2.7076439438532245,
+          "coverage": 0.99745,
+          "exact_99_lower": 0.9964902132668527
+        },
+        {
+          "name": "heading-500000-bin090-105",
+          "calibration_quantile": 3.279277855346848,
+          "coverage": 0.9968,
+          "exact_99_lower": 0.995741682123068
+        },
+        {
+          "name": "heading-500000-bin105-120",
+          "calibration_quantile": 3.6335393392054023,
+          "coverage": 0.99265,
+          "exact_99_lower": 0.9911187162484367
+        },
+        {
+          "name": "heading-500000-bin120-135",
+          "calibration_quantile": 2.3977665007564766,
+          "coverage": 0.9985,
+          "exact_99_lower": 0.9977308357967871
+        },
+        {
+          "name": "heading-500000-bin135-150",
+          "calibration_quantile": 2.1517393472512785,
+          "coverage": 0.9996,
+          "exact_99_lower": 0.999130071882476
+        },
+        {
+          "name": "heading-500000-bin150-165",
+          "calibration_quantile": 2.12759918550182,
+          "coverage": 0.9999,
+          "exact_99_lower": 0.9995797699586291
+        },
+        {
+          "name": "heading-500000-bin165-180",
+          "calibration_quantile": 2.3943170104429075,
+          "coverage": 1.0,
+          "exact_99_lower": 0.9997697679981599
+        },
+        {
+          "name": "rest-1000000-bin000-015",
+          "calibration_quantile": 5.755250509902058,
+          "coverage": 0.96785,
+          "exact_99_lower": 0.9648294184868149
+        },
+        {
+          "name": "rest-1000000-bin015-030",
+          "calibration_quantile": 2.8689993492487784,
+          "coverage": 0.99235,
+          "exact_99_lower": 0.9907906919963949
+        },
+        {
+          "name": "rest-1000000-bin030-045",
+          "calibration_quantile": 8.454692233177777,
+          "coverage": 0.9478,
+          "exact_99_lower": 0.9440267063882999
+        },
+        {
+          "name": "rest-1000000-bin045-060",
+          "calibration_quantile": 7.547633803206395,
+          "coverage": 0.9615,
+          "exact_99_lower": 0.9582176609557251
+        },
+        {
+          "name": "rest-1000000-bin060-075",
+          "calibration_quantile": 2.4088436178598047,
+          "coverage": 0.99895,
+          "exact_99_lower": 0.9982828356904321
+        },
+        {
+          "name": "rest-1000000-bin075-090",
+          "calibration_quantile": 2.123075244290974,
+          "coverage": 1.0,
+          "exact_99_lower": 0.9997697679981599
+        },
+        {
+          "name": "rest-1000000-bin090-105",
+          "calibration_quantile": 2.1162262186972205,
+          "coverage": 1.0,
+          "exact_99_lower": 0.9997697679981599
+        },
+        {
+          "name": "rest-1000000-bin105-120",
+          "calibration_quantile": 2.1671935553912665,
+          "coverage": 1.0,
+          "exact_99_lower": 0.9997697679981599
+        },
+        {
+          "name": "rest-1000000-bin120-135",
+          "calibration_quantile": 2.2669018306581195,
+          "coverage": 0.9999,
+          "exact_99_lower": 0.9995797699586291
+        },
+        {
+          "name": "rest-1000000-bin135-150",
+          "calibration_quantile": 2.4397434952218724,
+          "coverage": 0.9995,
+          "exact_99_lower": 0.9989930214273812
+        },
+        {
+          "name": "rest-1000000-bin150-165",
+          "calibration_quantile": 2.505450220211338,
+          "coverage": 0.99795,
+          "exact_99_lower": 0.9970748690262354
+        },
+        {
+          "name": "rest-1000000-bin165-180",
+          "calibration_quantile": 2.271265046411267,
+          "coverage": 0.99935,
+          "exact_99_lower": 0.9987933802052993
+        },
+        {
+          "name": "rest-500000-bin000-015",
+          "calibration_quantile": 3.2748043623127394,
+          "coverage": 0.99605,
+          "exact_99_lower": 0.9948897233399947
+        },
+        {
+          "name": "rest-500000-bin015-030",
+          "calibration_quantile": 4.078053583247089,
+          "coverage": 0.9933,
+          "exact_99_lower": 0.9918315057565081
+        },
+        {
+          "name": "rest-500000-bin030-045",
+          "calibration_quantile": 3.901789611524116,
+          "coverage": 0.9958,
+          "exact_99_lower": 0.9946079334351481
+        },
+        {
+          "name": "rest-500000-bin045-060",
+          "calibration_quantile": 2.9443816908429405,
+          "coverage": 0.9923,
+          "exact_99_lower": 0.9907360761095418
+        },
+        {
+          "name": "rest-500000-bin060-075",
+          "calibration_quantile": 2.4653094539634814,
+          "coverage": 0.9988,
+          "exact_99_lower": 0.9980968227619798
+        },
+        {
+          "name": "rest-500000-bin075-090",
+          "calibration_quantile": 2.1525011471651925,
+          "coverage": 1.0,
+          "exact_99_lower": 0.9997697679981599
+        },
+        {
+          "name": "rest-500000-bin090-105",
+          "calibration_quantile": 2.171617454605496,
+          "coverage": 0.99995,
+          "exact_99_lower": 0.999668129179426
+        },
+        {
+          "name": "rest-500000-bin105-120",
+          "calibration_quantile": 2.255871521855563,
+          "coverage": 1.0,
+          "exact_99_lower": 0.9997697679981599
+        },
+        {
+          "name": "rest-500000-bin120-135",
+          "calibration_quantile": 2.2342374854594285,
+          "coverage": 1.0,
+          "exact_99_lower": 0.9997697679981599
+        },
+        {
+          "name": "rest-500000-bin135-150",
+          "calibration_quantile": 2.1864796605776537,
+          "coverage": 1.0,
+          "exact_99_lower": 0.9997697679981599
+        },
+        {
+          "name": "rest-500000-bin150-165",
+          "calibration_quantile": 2.2535999978190717,
+          "coverage": 0.99985,
+          "exact_99_lower": 0.9994978325781716
+        },
+        {
+          "name": "rest-500000-bin165-180",
+          "calibration_quantile": 2.320770581853538,
+          "coverage": 0.99925,
+          "exact_99_lower": 0.9986632482450233
+        },
+        {
+          "name": "uniform-1000000-bin000-015",
+          "calibration_quantile": 4.605730371388766,
+          "coverage": 0.991,
+          "exact_99_lower": 0.9893210309315492
+        },
+        {
+          "name": "uniform-1000000-bin015-030",
+          "calibration_quantile": 4.5071714928111755,
+          "coverage": 0.99685,
+          "exact_99_lower": 0.9957988845829249
+        },
+        {
+          "name": "uniform-1000000-bin030-045",
+          "calibration_quantile": 3.6081388012661204,
+          "coverage": 0.9939,
+          "exact_99_lower": 0.9924922748683827
+        },
+        {
+          "name": "uniform-1000000-bin045-060",
+          "calibration_quantile": 4.866184381765161,
+          "coverage": 0.98945,
+          "exact_99_lower": 0.9876445009353887
+        },
+        {
+          "name": "uniform-1000000-bin060-075",
+          "calibration_quantile": 4.765035113124413,
+          "coverage": 0.98715,
+          "exact_99_lower": 0.9851732950158265
+        },
+        {
+          "name": "uniform-1000000-bin075-090",
+          "calibration_quantile": 4.551689354615281,
+          "coverage": 0.99365,
+          "exact_99_lower": 0.9922166016697673
+        },
+        {
+          "name": "uniform-1000000-bin090-105",
+          "calibration_quantile": 4.212569970948866,
+          "coverage": 0.99505,
+          "exact_99_lower": 0.9937678852784444
+        },
+        {
+          "name": "uniform-1000000-bin105-120",
+          "calibration_quantile": 2.6927128227269352,
+          "coverage": 0.99845,
+          "exact_99_lower": 0.9976704879648963
+        },
+        {
+          "name": "uniform-1000000-bin120-135",
+          "calibration_quantile": 2.8883074562174285,
+          "coverage": 0.9973,
+          "exact_99_lower": 0.9963164586514637
+        },
+        {
+          "name": "uniform-1000000-bin135-150",
+          "calibration_quantile": 2.8483921949933624,
+          "coverage": 0.99905,
+          "exact_99_lower": 0.998408242843837
+        },
+        {
+          "name": "uniform-1000000-bin150-165",
+          "calibration_quantile": 2.760941002501981,
+          "coverage": 0.99965,
+          "exact_99_lower": 0.9992001818137197
+        },
+        {
+          "name": "uniform-1000000-bin165-180",
+          "calibration_quantile": 3.0095719295369316,
+          "coverage": 0.9978,
+          "exact_99_lower": 0.9968984931738731
+        },
+        {
+          "name": "uniform-500000-bin000-015",
+          "calibration_quantile": 3.5638212660423356,
+          "coverage": 0.9953,
+          "exact_99_lower": 0.9940470862396609
+        },
+        {
+          "name": "uniform-500000-bin015-030",
+          "calibration_quantile": 3.332963310236091,
+          "coverage": 0.9928,
+          "exact_99_lower": 0.9912829469379147
+        },
+        {
+          "name": "uniform-500000-bin030-045",
+          "calibration_quantile": 4.080182140792594,
+          "coverage": 0.9937,
+          "exact_99_lower": 0.9922716947400119
+        },
+        {
+          "name": "uniform-500000-bin045-060",
+          "calibration_quantile": 3.732707459616802,
+          "coverage": 0.9913,
+          "exact_99_lower": 0.9896467825439998
+        },
+        {
+          "name": "uniform-500000-bin060-075",
+          "calibration_quantile": 4.467210095771872,
+          "coverage": 0.99125,
+          "exact_99_lower": 0.9895924593808587
+        },
+        {
+          "name": "uniform-500000-bin075-090",
+          "calibration_quantile": 4.5665544066656265,
+          "coverage": 0.9864,
+          "exact_99_lower": 0.9843709648463204
+        },
+        {
+          "name": "uniform-500000-bin090-105",
+          "calibration_quantile": 5.176836917493382,
+          "coverage": 0.9862,
+          "exact_99_lower": 0.9841572654989221
+        },
+        {
+          "name": "uniform-500000-bin105-120",
+          "calibration_quantile": 3.317115205071938,
+          "coverage": 0.99595,
+          "exact_99_lower": 0.9947768896043243
+        },
+        {
+          "name": "uniform-500000-bin120-135",
+          "calibration_quantile": 2.437142917696844,
+          "coverage": 0.9977,
+          "exact_99_lower": 0.9967814005125462
+        },
+        {
+          "name": "uniform-500000-bin135-150",
+          "calibration_quantile": 2.290113105389821,
+          "coverage": 0.99895,
+          "exact_99_lower": 0.9982828356904321
+        },
+        {
+          "name": "uniform-500000-bin150-165",
+          "calibration_quantile": 2.1800979738856188,
+          "coverage": 0.9999,
+          "exact_99_lower": 0.9995797699586291
+        },
+        {
+          "name": "uniform-500000-bin165-180",
+          "calibration_quantile": 2.2067723207837626,
+          "coverage": 0.9992,
+          "exact_99_lower": 0.9985988988003243
+        }
+      ]
+    }
+  ],
+  "width_study_intervals": {
+    "interval_reproduced": 182
+  },
+  "uniform_minus_donor_descriptive_bootstrap": {
+    "500000": {
+      "interval_pp": [
+        -4.939236111111102,
+        0.4318847656250026
+      ],
+      "estimate_pp": -1.7100694444444446,
+      "draws": 20000
+    },
+    "1000000": {
+      "interval_pp": [
+        -1.6797146267361107,
+        1.8923882378472234
+      ],
+      "estimate_pp": 0.24739583333333331,
+      "draws": 20000
+    }
+  },
+  "planning_naive_boundary_false_noninferiority_pct": {
+    "10": [
+      6.984999999999999,
+      6.995
+    ],
+    "15": [
+      5.8500000000000005,
+      5.845000000000001
+    ],
+    "20": [
+      5.155,
+      5.095000000000001
+    ],
+    "30": [
+      4.185,
+      4.19
+    ]
+  }
+}

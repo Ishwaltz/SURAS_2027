@@ -1,0 +1,5 @@
+# Third-party sources
+
+- The reduced planar vehicle model is based on the REMUS 100 model from Thor I. Fossen’s PythonVehicleSimulator. The upstream license notice is reproduced [as received](../third_party/PythonVehicleSimulator-LICENSE.txt). [Pinned upstream source and notice](https://github.com/cybergalactic/PythonVehicleSimulator/tree/a93d1938ba1f78f2580c24c73f003091b2f03cd0).
+- The bundled ocean caches are subsets of the GOFS 3.1 HYCOM + NCODA Global Analysis, GLBy0.08, experiment 93.0, at 20 m. HYCOM identifies its provided data as approved for public release and unlimited distribution. Cite HYCOM and the specific product when reusing the caches. [HYCOM data policy](https://www.hycom.org/data/) · [HYCOM analysis product](https://www.hycom.org/dataserver/gofs-3pt1/analysis).
+- The archived models were trained with Stable-Baselines3. The package dependencies for reproducing the analysis and replaying checkpoints are installed by pip. [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3).

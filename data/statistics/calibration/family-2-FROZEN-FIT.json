@@ -1,0 +1,513 @@
+{
+  "at": "2026-11-26T07:27:23.968133+00:00",
+  "family": 2,
+  "critical": 8.454692233177777,
+  "scenarios": [
+    {
+      "name": "heading-1000000-bin000-015",
+      "scenario": 0,
+      "critical": 3.820013672896747,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin015-030",
+      "scenario": 1,
+      "critical": 3.144704425078715,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin030-045",
+      "scenario": 2,
+      "critical": 3.7817163627893544,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin045-060",
+      "scenario": 3,
+      "critical": 2.840859590882695,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin060-075",
+      "scenario": 4,
+      "critical": 2.881167075518168,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin075-090",
+      "scenario": 5,
+      "critical": 2.636288519806005,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin090-105",
+      "scenario": 6,
+      "critical": 2.3387859956337134,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin105-120",
+      "scenario": 7,
+      "critical": 2.2439467575845584,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin120-135",
+      "scenario": 8,
+      "critical": 2.3750252226545663,
+      "nonfinite_ratio": 4,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin135-150",
+      "scenario": 9,
+      "critical": 2.132986845543337,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin150-165",
+      "scenario": 10,
+      "critical": 2.282297532174808,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-1000000-bin165-180",
+      "scenario": 11,
+      "critical": 4.771878801953164,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin000-015",
+      "scenario": 12,
+      "critical": 2.2806434070587844,
+      "nonfinite_ratio": 40,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin015-030",
+      "scenario": 13,
+      "critical": 2.8048632448276565,
+      "nonfinite_ratio": 56,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin030-045",
+      "scenario": 14,
+      "critical": 2.766961256400999,
+      "nonfinite_ratio": 267,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin045-060",
+      "scenario": 15,
+      "critical": 2.403122282221979,
+      "nonfinite_ratio": 18,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin060-075",
+      "scenario": 16,
+      "critical": 2.4447006998255625,
+      "nonfinite_ratio": 4,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin075-090",
+      "scenario": 17,
+      "critical": 2.7076439438515947,
+      "nonfinite_ratio": 3,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin090-105",
+      "scenario": 18,
+      "critical": 3.2792778553458017,
+      "nonfinite_ratio": 8,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin105-120",
+      "scenario": 19,
+      "critical": 3.6335393392045567,
+      "nonfinite_ratio": 29,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin120-135",
+      "scenario": 20,
+      "critical": 2.3977665007564766,
+      "nonfinite_ratio": 2,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin135-150",
+      "scenario": 21,
+      "critical": 2.1517393472514823,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin150-165",
+      "scenario": 22,
+      "critical": 2.1275991855016283,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000-bin165-180",
+      "scenario": 23,
+      "critical": 2.3943170104429075,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin000-015",
+      "scenario": 24,
+      "critical": 5.755250509902058,
+      "nonfinite_ratio": 417,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin015-030",
+      "scenario": 25,
+      "critical": 2.8689993492487784,
+      "nonfinite_ratio": 53,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin030-045",
+      "scenario": 26,
+      "critical": 8.454692233177777,
+      "nonfinite_ratio": 16,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin045-060",
+      "scenario": 27,
+      "critical": 7.547633803206395,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin060-075",
+      "scenario": 28,
+      "critical": 2.4088436178598047,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin075-090",
+      "scenario": 29,
+      "critical": 2.1230752442909795,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin090-105",
+      "scenario": 30,
+      "critical": 2.1162262186972236,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin105-120",
+      "scenario": 31,
+      "critical": 2.1671935553912665,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin120-135",
+      "scenario": 32,
+      "critical": 2.2669018306581172,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin135-150",
+      "scenario": 33,
+      "critical": 2.4397434952218724,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin150-165",
+      "scenario": 34,
+      "critical": 2.505450220211339,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-bin165-180",
+      "scenario": 35,
+      "critical": 2.271265046411268,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin000-015",
+      "scenario": 36,
+      "critical": 3.2748043623127394,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin015-030",
+      "scenario": 37,
+      "critical": 4.078053583247292,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin030-045",
+      "scenario": 38,
+      "critical": 3.901789611524178,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin045-060",
+      "scenario": 39,
+      "critical": 2.9443816908429197,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin060-075",
+      "scenario": 40,
+      "critical": 2.465309453963499,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin075-090",
+      "scenario": 41,
+      "critical": 2.1525011471651982,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin090-105",
+      "scenario": 42,
+      "critical": 2.1716174546054985,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin105-120",
+      "scenario": 43,
+      "critical": 2.255871521855561,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin120-135",
+      "scenario": 44,
+      "critical": 2.2342374854594285,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin135-150",
+      "scenario": 45,
+      "critical": 2.1864796605776546,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin150-165",
+      "scenario": 46,
+      "critical": 2.25359999781907,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000-bin165-180",
+      "scenario": 47,
+      "critical": 2.320770581853537,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin000-015",
+      "scenario": 48,
+      "critical": 4.605730371388766,
+      "nonfinite_ratio": 1,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin015-030",
+      "scenario": 49,
+      "critical": 4.507171492810535,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin030-045",
+      "scenario": 50,
+      "critical": 3.608138801266411,
+      "nonfinite_ratio": 1,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin045-060",
+      "scenario": 51,
+      "critical": 4.866184381765562,
+      "nonfinite_ratio": 1,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin060-075",
+      "scenario": 52,
+      "critical": 4.76503511312366,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin075-090",
+      "scenario": 53,
+      "critical": 4.551689354615281,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin090-105",
+      "scenario": 54,
+      "critical": 4.21256997094925,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin105-120",
+      "scenario": 55,
+      "critical": 2.6927128227269352,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin120-135",
+      "scenario": 56,
+      "critical": 2.8883074562171664,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin135-150",
+      "scenario": 57,
+      "critical": 2.8483921949935227,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin150-165",
+      "scenario": 58,
+      "critical": 2.76094100250189,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-bin165-180",
+      "scenario": 59,
+      "critical": 3.0095719295369316,
+      "nonfinite_ratio": 1,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin000-015",
+      "scenario": 60,
+      "critical": 3.5638212660424835,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin015-030",
+      "scenario": 61,
+      "critical": 3.3329633102362317,
+      "nonfinite_ratio": 2,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin030-045",
+      "scenario": 62,
+      "critical": 4.08018214079277,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin045-060",
+      "scenario": 63,
+      "critical": 3.7327074596169854,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin060-075",
+      "scenario": 64,
+      "critical": 4.467210095771206,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin075-090",
+      "scenario": 65,
+      "critical": 4.566554406666239,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin090-105",
+      "scenario": 66,
+      "critical": 5.176836917492518,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin105-120",
+      "scenario": 67,
+      "critical": 3.317115205072178,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin120-135",
+      "scenario": 68,
+      "critical": 2.43714291769611,
+      "nonfinite_ratio": 9,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin135-150",
+      "scenario": 69,
+      "critical": 2.290113105389584,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin150-165",
+      "scenario": 70,
+      "critical": 2.180097973885381,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000-bin165-180",
+      "scenario": 71,
+      "critical": 2.2067723207841334,
+      "nonfinite_ratio": 2,
+      "undefined_draws": 0
+    }
+  ],
+  "tuning_attempt": 1,
+  "validation_draws_seen": 0
+}

@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "created": "2026-11-22",
+  "scope": "development-only",
+  "budget_seeds": [
+    61001,
+    61002,
+    61003,
+    61004,
+    61005
+  ],
+  "variance_seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005,
+    71006,
+    71007,
+    71008,
+    71009,
+    71010,
+    71011,
+    71012,
+    71013,
+    71014,
+    71015,
+    71016,
+    71017,
+    71018,
+    71019,
+    71020,
+    71021,
+    71022,
+    71023,
+    71024,
+    71025,
+    71026,
+    71027,
+    71028,
+    71029,
+    71030
+  ],
+  "smoke_seeds": [
+    910001
+  ],
+  "budget_ceiling": 1000000,
+  "milestones": [
+    100000,
+    250000,
+    500000,
+    1000000
+  ],
+  "development_year": 2022,
+  "locations": [
+    {
+      "id": "P1",
+      "latitude": 12,
+      "longitude": 180
+    },
+    {
+      "id": "P2",
+      "latitude": 12,
+      "longitude": 200
+    },
+    {
+      "id": "P3",
+      "latitude": 12,
+      "longitude": 220
+    },
+    {
+      "id": "P4",
+      "latitude": 18,
+      "longitude": 180
+    },
+    {
+      "id": "P5",
+      "latitude": 18,
+      "longitude": 200
+    },
+    {
+      "id": "P6",
+      "latitude": 18,
+      "longitude": 220
+    },
+    {
+      "id": "P7",
+      "latitude": 24,
+      "longitude": 180
+    },
+    {
+      "id": "P8",
+      "latitude": 24,
+      "longitude": 200
+    },
+    {
+      "id": "P9",
+      "latitude": 24,
+      "longitude": 220
+    },
+    {
+      "id": "P10",
+      "latitude": 30,
+      "longitude": 180
+    },
+    {
+      "id": "P11",
+      "latitude": 30,
+      "longitude": 200
+    },
+    {
+      "id": "P12",
+      "latitude": 30,
+      "longitude": 220
+    }
+  ],
+  "dates": [
+    "2022-01-02",
+    "2022-01-09",
+    "2022-01-16",
+    "2022-01-23",
+    "2022-04-02",
+    "2022-04-09",
+    "2022-04-16",
+    "2022-04-23",
+    "2022-07-02",
+    "2022-07-09",
+    "2022-07-16",
+    "2022-07-23",
+    "2022-10-02",
+    "2022-10-09",
+    "2022-10-16",
+    "2022-10-23"
+  ],
+  "turn_templates": [
+    [
+      0,
+      60,
+      -90,
+      120,
+      -60,
+      90,
+      -90,
+      120,
+      -60
+    ],
+    [
+      0,
+      45,
+      -135,
+      75,
+      -45,
+      135,
+      -75,
+      45,
+      -90
+    ],
+    [
+      0,
+      90,
+      90,
+      -90,
+      -90,
+      90,
+      90,
+      -90,
+      -90
+    ],
+    [
+      0,
+      120,
+      -45,
+      -120,
+      90,
+      45,
+      -135,
+      60,
+      -60
+    ]
+  ],
+  "residual_replicates": 2,
+  "case_rng_seed": 2026112201,
+  "training_device": "pending-measured-benchmark",
+  "final_confirmation": {
+    "state": "sealed-unselected",
+    "allow_download": false,
+    "allow_evaluation": false
+  },
+  "precision": {
+    "halfwidth": 0.05,
+    "confidence": 0.95,
+    "assurance": 0.9,
+    "coverage_simulations": 5000
+  }
+}

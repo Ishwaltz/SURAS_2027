@@ -1,0 +1,72 @@
+{
+  "at": "2026-11-26T07:23:05.807867+00:00",
+  "family": 1,
+  "critical": 3.8472320583854085,
+  "scenarios": [
+    {
+      "name": "heading-1000000-minus-500000",
+      "scenario": 0,
+      "critical": 2.256923171916283,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-minus-rest-1000000",
+      "scenario": 1,
+      "critical": 2.4652034506575533,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-minus-rest-500000",
+      "scenario": 2,
+      "critical": 2.4524893031753052,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000-minus-500000",
+      "scenario": 3,
+      "critical": 2.0789344342232345,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000-minus-500000",
+      "scenario": 4,
+      "critical": 2.2255042369727915,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-minus-heading-1000000",
+      "scenario": 5,
+      "critical": 2.1858976218408297,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-minus-heading-500000",
+      "scenario": 6,
+      "critical": 3.8472320583854085,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-minus-rest-1000000",
+      "scenario": 7,
+      "critical": 2.4784397659565385,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-minus-rest-500000",
+      "scenario": 8,
+      "critical": 2.4248994302514535,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    }
+  ],
+  "tuning_attempt": 1,
+  "validation_draws_seen": 0
+}

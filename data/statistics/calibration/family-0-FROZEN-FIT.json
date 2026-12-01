@@ -1,0 +1,51 @@
+{
+  "at": "2026-11-26T07:22:58.773929+00:00",
+  "family": 0,
+  "critical": 4.0365868532112605,
+  "scenarios": [
+    {
+      "name": "heading-1000000",
+      "scenario": 0,
+      "critical": 2.5222609344564297,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "heading-500000",
+      "scenario": 1,
+      "critical": 2.2704139861335597,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-1000000",
+      "scenario": 2,
+      "critical": 2.5237638297508194,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "rest-500000",
+      "scenario": 3,
+      "critical": 2.5747051190730312,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-1000000",
+      "scenario": 4,
+      "critical": 3.6951245293453443,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    },
+    {
+      "name": "uniform-500000",
+      "scenario": 5,
+      "critical": 4.0365868532112605,
+      "nonfinite_ratio": 0,
+      "undefined_draws": 0
+    }
+  ],
+  "tuning_attempt": 1,
+  "validation_draws_seen": 0
+}

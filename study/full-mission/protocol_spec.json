@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "experiment_id": "E38",
+  "prepared_date": "2026-11-30",
+  "timezone": "Asia/Kolkata",
+  "plan_kind": "prospective_scientific_task_specification_with_performance_only_hardware_allocation",
+  "arms": [
+    {"id": "narrow", "heading_half_width_rad": 0.5, "heading_distribution": "Uniform[-0.5,0.5) relative to first-goal bearing at initial reset"},
+    {"id": "broad", "heading_half_width_rad": 3.141592653589793, "heading_distribution": "Uniform[-pi,pi) relative to first-goal bearing at initial reset"}
+  ],
+  "seeds": [71001,71002,71003,71004,71005,71006,71007,71008,71009,71010,71011,71012,71013,71014,71015,71016,71017,71018,71019,71020,71021,71022,71023,71024,71025,71026,71027,71028,71029,71030],
+  "task_sets": {
+    "training": {
+      "cartesian_product": ["arms.id", "seeds"],
+      "count": 60,
+      "id_template": "{arm}-{seed}",
+      "decisions": 1000000,
+      "gradient_updates": 999500,
+      "retained_policy_steps": [100000,250000,500000,1000000],
+      "must_start_from_scratch": true,
+      "must_exclude_benchmark_models": true
+    },
+    "evaluation": {
+      "cartesian_product": ["arms.id", "seeds", "quantitative_steps"],
+      "count": 120,
+      "id_template": "{arm}-{seed}-{steps}",
+      "cases_per_panel": 1536,
+      "all_cases_required": true,
+      "all_failures_required": true,
+      "new_case_generation": false
+    },
+    "guidance": {
+      "mode": "reuse_existing_E37_full_rows_if_identical_task_and_source_proof_passes",
+      "arms": ["los", "endpoint"],
+      "panels": 2,
+      "training_seeds_per_guide": 0,
+      "cases_per_guide": 1536,
+      "speed_m_s": 2.4,
+      "los_lookahead_m": 25,
+      "fresh_grid_or_selection_authorized": false
+    }
+  },
+  "quantitative_steps": [500000,1000000],
+  "sac": {
+    "hidden_layers": [64,64],
+    "learning_rate": 0.0003,
+    "batch_size": 128,
+    "buffer_size": 50000,
+    "learning_starts": 500,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "other_defaults": "Resolve from the existing pinned SAC implementation; record every resolved constructor default before scientific launch; no tuning."
+  },
+  "mission": {
+    "gates": 9,
+    "mission_effort_proxy_s": 911.25,
+    "effort_renews_at_gate": false,
+    "active_leg_timeout_s": 135,
+    "goal_capture_radius_m": 4,
+    "physics_dt_s": 0.1,
+    "action_decision_hz": 1,
+    "observation_dimensions": 14,
+    "budget_component_zero_index": 13,
+    "budget_observation": "max(0, 911.25 - cumulative_effort)/100",
+    "budget_initial_observation": 9.1125,
+    "time_component_zero_index": 12,
+    "time_observation": "remaining_active_leg_time/100",
+    "new_normalization_or_adapter": false,
+    "future_goal_or_gate_index_features": false,
+    "initial_motion_and_actuators": "zero",
+    "physical_resets_at_gate": false,
+    "stop_precedence": ["effort_exhaustion","operating_boundary","capture","timeout"],
+    "reward": "unchanged continuous-route progress/2.5 - 0.03*dt - 0.04*d_effort + 15 per captured gate - 10 on task failure"
+  },
+  "training_contexts": {
+    "generator": "existing route_env.make_route on train split only",
+    "source_reference_sha256": "ffa102c3739393b420bead185aaa2380538aeef4d86da7b2f72588539eed1167",
+    "training_manifest_sha256": "ec055eae42d5a7d6d97a3b3b42df6469561a9ab3ca14058056c87716d4b9579b",
+    "windows": ["2023-02-05","2023-02-26","2023-03-19","2023-04-09"],
+    "recipe": "HPG",
+    "start_box_half_width_m": 1200,
+    "leg_length_range_m": [115,145],
+    "relative_turn_degrees": [0,60,-90,120,-60,90,-90,120,-60],
+    "mirror_values": [-1,1],
+    "matching": "Same seed and episode ordinal imply identical non-heading context and latent heading draw. No extra arm-specific context RNG draw.",
+    "achieved_state_visitation_equal": false,
+    "development_payloads_accessible_to_trainer": false
+  },
+  "evaluation_contexts": {
+    "case_sha256": "52eb2818f5c4d804d932b5768c32675951f521b2b02845fe8093209a7d1cb724",
+    "case_count": 1536,
+    "site_date_blocks": 192,
+    "nested_route_residual_cases_per_block": 8,
+    "initial_heading": "unchanged registered near-aligned development headings",
+    "deterministic_policy": true,
+    "final_test_access": false
+  },
+  "hardware_allocation": {
+    "status": "pending_both_machine_benchmark",
+    "selection_criteria": ["end_to_end_decisions_and_updates_per_wall_second", "memory_feasibility", "numerical_and_integrity_parity"],
+    "scientific_scores_allowed_for_selection": false,
+    "both_arms_of_seed_same_host_backend": true,
+    "required_allocation_fields_per_seed": ["seed","host","device_backend","runtime_versions","concurrency","benchmark_receipt_sha256","preflight_receipt_sha256"],
+    "unresolved_fields_block_training": true,
+    "benchmark_seed_ids_must_not_intersect": [71001,71002,71003,71004,71005,71006,71007,71008,71009,71010,71011,71012,71013,71014,71015,71016,71017,71018,71019,71020,71021,71022,71023,71024,71025,71026,71027,71028,71029,71030],
+    "benchmark_models_or_rows_in_scientific_cohort": false,
+    "cross_backend_bit_identity_claimed": false
+  },
+  "required_task_provenance": ["task_id","arm","seed","host","device_backend","source_freeze_sha256","protocol_sha256","training_data_manifest_sha256","runtime_identity","start_timestamp","end_timestamp","decisions","gradient_updates","checkpoint_hashes","recovery_receipts","full_journals"],
+  "metrics": ["completion","gates_reached","failure_types","path_length_m","effort_proxy_s","simulated_elapsed_s","mean_mission_finite_segment_rms_m","mean_mission_finite_segment_max_m","completed_effort_per_reference_km","all_attempt_spent_effort_per_reference_km","sampled_captured_goal_proximity_m","failed_active_goal_proximity_m"],
+  "reporting": {
+    "primary": "descriptive paired broad-minus-narrow completion and operating outcomes",
+    "subsets": ["all_attempts","completed","failed","common_success_pairs"],
+    "all_seed_dots_and_worst_seed": true,
+    "metric_specific_denominators": true,
+    "conditional_support_n_of_30": true,
+    "pooled_and_equal_contributing_seed_means_separate": true,
+    "paired_checkpoint_change": "1M minus 500k for each continued learner",
+    "first_delivery_intervals": false,
+    "E36_interval_reuse": false,
+    "confirmatory_NI_equivalence_plateau_sufficiency": false
+  },
+  "prelaunch_checks": ["protocol_source_data_freeze","exact_60_training_and_120_evaluation_task_set","no_scientific_pilot_ID_overlap","resolved_paired_hardware_allocation","both_machine_benchmark_receipts","shared_allowance_and_input_semantics","zero_initial_motion_actuators","matched_ordinal_contexts","finite_rewards_and_numerical_parity","full_recovery_continuation","exact_decision_update_accounting","guidance_reuse_proof_or_explicit_comparison_block"],
+  "prohibited": ["early_stopping","score_based_allocation_or_tuning","budget_cuts_or_extensions","extra_scientific_arms","new_normalization","new_development_cases","final_test_access","hidden_failures","unapproved_guidance_grid","publishing"]
+}

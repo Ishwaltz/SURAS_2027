@@ -1,0 +1,33 @@
+{
+  "scope": "Development isolated training-only copy; no validation or final payloads",
+  "experiment": "expt_93.0",
+  "product": "GOFS 3.1 HYCOM + NCODA Global Analysis",
+  "grid": "GLBy0.08",
+  "depth_m": 20,
+  "blocks": [
+    {
+      "id": "train-2023-02-05",
+      "split": "train",
+      "cache": "train-2023-02-05.npz",
+      "sha256": "d6630d75ee1009cfccde8e5ff4e9382830a58a137fea7507622fb337b4598a0d"
+    },
+    {
+      "id": "train-2023-02-26",
+      "split": "train",
+      "cache": "train-2023-02-26.npz",
+      "sha256": "45ba138292ec15ba2a140aa9f07efef39c122d7d0a891fe6f981028ed992ba6f"
+    },
+    {
+      "id": "train-2023-03-19",
+      "split": "train",
+      "cache": "train-2023-03-19.npz",
+      "sha256": "db0b105823429439fd18963fcf19d2bdc3e9086e359a72730c2cbff62c51a301"
+    },
+    {
+      "id": "train-2023-04-09",
+      "split": "train",
+      "cache": "train-2023-04-09.npz",
+      "sha256": "87aa5fbcf5ad1ac4e95483d8b082da86d4888f3d33f2127da14874556bc7e52a"
+    }
+  ]
+}

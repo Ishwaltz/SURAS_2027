@@ -1,0 +1,108 @@
+{
+  "family": 0,
+  "name": "completion_means",
+  "passed": true,
+  "critical": 4.0365868532112605,
+  "fitted_critical": 4.0365868532112605,
+  "eligible_scenarios": 6,
+  "structurally_ineligible": [],
+  "validation": [
+    {
+      "name": "heading-1000000",
+      "scenario": 0,
+      "covered": 19786,
+      "draws": 20000,
+      "coverage": 0.9893,
+      "exact_one_sided99_lower": 0.9874827798268614,
+      "undefined_draws": 0,
+      "passed": true,
+      "median_unclipped_halfwidth": 0.02381375550792947,
+      "clipped_width_quantiles": [
+        0.027762038722668952,
+        0.04536095501282511,
+        0.06447159175502208
+      ]
+    },
+    {
+      "name": "heading-500000",
+      "scenario": 1,
+      "covered": 19876,
+      "draws": 20000,
+      "coverage": 0.9938,
+      "exact_one_sided99_lower": 0.992381942740002,
+      "undefined_draws": 0,
+      "passed": true,
+      "median_unclipped_halfwidth": 0.009506044281425596,
+      "clipped_width_quantiles": [
+        0.012165391481554443,
+        0.018817555196601055,
+        0.025240926213221094
+      ]
+    },
+    {
+      "name": "rest-1000000",
+      "scenario": 2,
+      "covered": 19797,
+      "draws": 20000,
+      "coverage": 0.98985,
+      "exact_one_sided99_lower": 0.9880761837534309,
+      "undefined_draws": 0,
+      "passed": true,
+      "median_unclipped_halfwidth": 0.15685075168812335,
+      "clipped_width_quantiles": [
+        0.17963668317013093,
+        0.29223145560476504,
+        0.4090628528627989
+      ]
+    },
+    {
+      "name": "rest-500000",
+      "scenario": 3,
+      "covered": 19640,
+      "draws": 20000,
+      "coverage": 0.982,
+      "exact_one_sided99_lower": 0.9796905353860376,
+      "undefined_draws": 0,
+      "passed": true,
+      "median_unclipped_halfwidth": 0.17283864464057203,
+      "clipped_width_quantiles": [
+        0.19309523006257343,
+        0.32419539223102656,
+        0.4430089188930931
+      ]
+    },
+    {
+      "name": "uniform-1000000",
+      "scenario": 4,
+      "covered": 19100,
+      "draws": 20000,
+      "coverage": 0.955,
+      "exact_one_sided99_lower": 0.9514739474651752,
+      "undefined_draws": 0,
+      "passed": true,
+      "median_unclipped_halfwidth": 0.02799601774154706,
+      "clipped_width_quantiles": [
+        0.020733862526761702,
+        0.047443733455343806,
+        0.0725772119463971
+      ]
+    },
+    {
+      "name": "uniform-500000",
+      "scenario": 5,
+      "covered": 19036,
+      "draws": 20000,
+      "coverage": 0.9518,
+      "exact_one_sided99_lower": 0.9481614044880818,
+      "undefined_draws": 0,
+      "passed": true,
+      "median_unclipped_halfwidth": 0.04573169893177839,
+      "clipped_width_quantiles": [
+        0.027669639177898404,
+        0.0709889407652341,
+        0.11793007165862392
+      ]
+    }
+  ],
+  "interval_action": "conditional_calibrated_pointwise_intervals_with_transfer_warning"
+}

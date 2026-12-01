@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-30T16:30:11.056640+00:00",
+  "issue": "v2 checked a versioned filename but saved its source mapping to the legacy v1 filename, overwriting that initial freeze record.",
+  "legacy_mapping_sha256": "1cc07cbfbf914828b8e9f4a37aab58d8fb15769cabafbe64152cf6f72cf56b62",
+  "mapping_original_recorded_at": "2026-11-30T16:02:11.436655+00:00",
+  "versioned_copy_created_now": true,
+  "versioned_copy_byte_identical": true,
+  "original_v1_freeze_bytes_preserved": false,
+  "original_v1_source_and_error_receipt_preserved": true,
+  "scientific_raw_or_numeric_tables_changed": false,
+  "claim_scope": "Post-completion descriptive source identity; not a retrospective preregistration. Original v1 freeze timestamp/content is not reconstructed or invented."
+}

@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "hashed_release_files": 172,
+  "registered_development_cases": 1536,
+  "heading_diagnostics": {
+    "narrow_initial_captured_entered": [
+      46050,
+      46080
+    ],
+    "later_120_to_135_deg": {
+      "rest": [
+        6085,
+        14362
+      ],
+      "uniform": [
+        32750,
+        32818
+      ]
+    }
+  },
+  "full_mission_diagnostics": {
+    "failed_attempts_by_cause": {
+      "timeout": 10863,
+      "operating_boundary": 215,
+      "effort_exhaustion": 0,
+      "data_edge": 0
+    },
+    "failed_attempts": 11078,
+    "maximum_effort_proxy_s": 691.0466445089596,
+    "allowance_proxy_s": 911.25,
+    "1m_narrow_broad_seed_wins": [
+      15,
+      15
+    ],
+    "1m_narrow_broad_worst_seed_pct": [
+      55.143229166666664,
+      46.61458333333333
+    ],
+    "1m_matched_success_vs_los": [
+      {
+        "arm": "narrow",
+        "steps": 1000000,
+        "guide": "los",
+        "both_completed": 43751,
+        "completion_gap_pp": -5.054253472222225,
+        "path_m": 34.513736850730155,
+        "effort_s": 24.521806242278423,
+        "time_s": 10.30060570044113,
+        "tracking_rms_m": 4.7875845478439505,
+        "tracking_max_m": 4.38405089957251,
+        "captured_goal_min_mean_m": 0.009632637279962868,
+        "failed_goal_min_m": null,
+        "active_goal_min_mean_m": 0.009632637279962868,
+        "spent_effort_per_reference_km": 21.125640922081484,
+        "completed_cost_effort_per_reference_km": 21.125640922081484,
+        "completed_path_excess_pct": 2.9657563739936554,
+        "remaining_effort_s": -24.521806242278423
+      },
+      {
+        "arm": "broad",
+        "steps": 1000000,
+        "guide": "los",
+        "both_completed": 43708,
+        "completion_gap_pp": -5.147569444444445,
+        "path_m": 41.17771927772375,
+        "effort_s": 27.849151147256357,
+        "time_s": 12.120746774045939,
+        "tracking_rms_m": 4.983820639825748,
+        "tracking_max_m": 4.769267020250428,
+        "captured_goal_min_mean_m": 0.012714477245187183,
+        "failed_goal_min_m": null,
+        "active_goal_min_mean_m": 0.012714477245187183,
+        "spent_effort_per_reference_km": 23.957489795654368,
+        "completed_cost_effort_per_reference_km": 23.957489795654368,
+        "completed_path_excess_pct": 3.5405941363745757,
+        "remaining_effort_s": -27.849151147256357
+      }
+    ]
+  }
+}

@@ -1,0 +1,962 @@
+[
+  {
+    "location": "P1",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P1",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P1",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P1",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P10",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P10",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P10",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P10",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P11",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P11",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P11",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P11",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P12",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P12",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P12",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P12",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P2",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P2",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P2",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P2",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P3",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P3",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P3",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P3",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P4",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P4",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P4",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P4",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P5",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P5",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P5",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P5",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P6",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P6",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P6",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P6",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P7",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P7",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P7",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P7",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P8",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P8",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P8",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P8",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P9",
+    "date": "2022-01-02",
+    "season": "2022-01"
+  },
+  {
+    "location": "P9",
+    "date": "2022-01-09",
+    "season": "2022-01"
+  },
+  {
+    "location": "P9",
+    "date": "2022-01-16",
+    "season": "2022-01"
+  },
+  {
+    "location": "P9",
+    "date": "2022-01-23",
+    "season": "2022-01"
+  },
+  {
+    "location": "P1",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P1",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P1",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P1",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P10",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P10",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P10",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P10",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P11",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P11",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P11",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P11",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P12",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P12",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P12",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P12",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P2",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P2",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P2",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P2",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P3",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P3",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P3",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P3",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P4",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P4",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P4",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P4",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P5",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P5",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P5",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P5",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P6",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P6",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P6",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P6",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P7",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P7",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P7",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P7",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P8",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P8",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P8",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P8",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P9",
+    "date": "2022-04-02",
+    "season": "2022-04"
+  },
+  {
+    "location": "P9",
+    "date": "2022-04-09",
+    "season": "2022-04"
+  },
+  {
+    "location": "P9",
+    "date": "2022-04-16",
+    "season": "2022-04"
+  },
+  {
+    "location": "P9",
+    "date": "2022-04-23",
+    "season": "2022-04"
+  },
+  {
+    "location": "P1",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P1",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P1",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P1",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P10",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P10",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P10",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P10",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P11",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P11",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P11",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P11",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P12",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P12",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P12",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P12",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P2",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P2",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P2",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P2",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P3",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P3",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P3",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P3",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P4",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P4",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P4",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P4",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P5",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P5",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P5",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P5",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P6",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P6",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P6",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P6",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P7",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P7",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P7",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P7",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P8",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P8",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P8",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P8",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P9",
+    "date": "2022-07-02",
+    "season": "2022-07"
+  },
+  {
+    "location": "P9",
+    "date": "2022-07-09",
+    "season": "2022-07"
+  },
+  {
+    "location": "P9",
+    "date": "2022-07-16",
+    "season": "2022-07"
+  },
+  {
+    "location": "P9",
+    "date": "2022-07-23",
+    "season": "2022-07"
+  },
+  {
+    "location": "P1",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P1",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P1",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P1",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P10",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P10",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P10",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P10",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P11",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P11",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P11",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P11",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P12",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P12",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P12",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P12",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P2",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P2",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P2",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P2",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P3",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P3",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P3",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P3",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P4",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P4",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P4",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P4",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P5",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P5",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P5",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P5",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P6",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P6",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P6",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P6",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P7",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P7",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P7",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P7",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P8",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P8",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P8",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P8",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  },
+  {
+    "location": "P9",
+    "date": "2022-10-02",
+    "season": "2022-10"
+  },
+  {
+    "location": "P9",
+    "date": "2022-10-09",
+    "season": "2022-10"
+  },
+  {
+    "location": "P9",
+    "date": "2022-10-16",
+    "season": "2022-10"
+  },
+  {
+    "location": "P9",
+    "date": "2022-10-23",
+    "season": "2022-10"
+  }
+]

@@ -1,0 +1,1439 @@
+{
+  "at": "2026-11-26T07:31:37.443698+00:00",
+  "wall_s": 603.8588981999783,
+  "families": [
+    {
+      "family": 0,
+      "name": "completion_means",
+      "passed": true,
+      "critical": 4.0365868532112605,
+      "fitted_critical": 4.0365868532112605,
+      "eligible_scenarios": 6,
+      "structurally_ineligible": [],
+      "validation": [
+        {
+          "name": "heading-1000000",
+          "scenario": 0,
+          "covered": 19786,
+          "draws": 20000,
+          "coverage": 0.9893,
+          "exact_one_sided99_lower": 0.9874827798268614,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.02381375550792947,
+          "clipped_width_quantiles": [
+            0.027762038722668952,
+            0.04536095501282511,
+            0.06447159175502208
+          ]
+        },
+        {
+          "name": "heading-500000",
+          "scenario": 1,
+          "covered": 19876,
+          "draws": 20000,
+          "coverage": 0.9938,
+          "exact_one_sided99_lower": 0.992381942740002,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.009506044281425596,
+          "clipped_width_quantiles": [
+            0.012165391481554443,
+            0.018817555196601055,
+            0.025240926213221094
+          ]
+        },
+        {
+          "name": "rest-1000000",
+          "scenario": 2,
+          "covered": 19797,
+          "draws": 20000,
+          "coverage": 0.98985,
+          "exact_one_sided99_lower": 0.9880761837534309,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.15685075168812335,
+          "clipped_width_quantiles": [
+            0.17963668317013093,
+            0.29223145560476504,
+            0.4090628528627989
+          ]
+        },
+        {
+          "name": "rest-500000",
+          "scenario": 3,
+          "covered": 19640,
+          "draws": 20000,
+          "coverage": 0.982,
+          "exact_one_sided99_lower": 0.9796905353860376,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.17283864464057203,
+          "clipped_width_quantiles": [
+            0.19309523006257343,
+            0.32419539223102656,
+            0.4430089188930931
+          ]
+        },
+        {
+          "name": "uniform-1000000",
+          "scenario": 4,
+          "covered": 19100,
+          "draws": 20000,
+          "coverage": 0.955,
+          "exact_one_sided99_lower": 0.9514739474651752,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.02799601774154706,
+          "clipped_width_quantiles": [
+            0.020733862526761702,
+            0.047443733455343806,
+            0.0725772119463971
+          ]
+        },
+        {
+          "name": "uniform-500000",
+          "scenario": 5,
+          "covered": 19036,
+          "draws": 20000,
+          "coverage": 0.9518,
+          "exact_one_sided99_lower": 0.9481614044880818,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.04573169893177839,
+          "clipped_width_quantiles": [
+            0.027669639177898404,
+            0.0709889407652341,
+            0.11793007165862392
+          ]
+        }
+      ],
+      "interval_action": "conditional_calibrated_pointwise_intervals_with_transfer_warning"
+    },
+    {
+      "family": 1,
+      "name": "paired_differences",
+      "passed": true,
+      "critical": 3.8472320583854085,
+      "fitted_critical": 3.8472320583854085,
+      "eligible_scenarios": 9,
+      "structurally_ineligible": [],
+      "validation": [
+        {
+          "name": "heading-1000000-minus-500000",
+          "scenario": 0,
+          "covered": 19841,
+          "draws": 20000,
+          "coverage": 0.99205,
+          "exact_one_sided99_lower": 0.9904632227137392,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.022354122524867813,
+          "clipped_width_quantiles": [
+            0.027357377157367316,
+            0.044708245049735626,
+            0.061197338146785484
+          ]
+        },
+        {
+          "name": "heading-minus-rest-1000000",
+          "scenario": 1,
+          "covered": 19744,
+          "draws": 20000,
+          "coverage": 0.9872,
+          "exact_one_sided99_lower": 0.985226839482896,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.1507048652020922,
+          "clipped_width_quantiles": [
+            0.1859532464349533,
+            0.2976661744290062,
+            0.4054429166823738
+          ]
+        },
+        {
+          "name": "heading-minus-rest-500000",
+          "scenario": 2,
+          "covered": 19594,
+          "draws": 20000,
+          "coverage": 0.9797,
+          "exact_one_sided99_lower": 0.9772583620985128,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.1653576154911847,
+          "clipped_width_quantiles": [
+            0.19147673649160116,
+            0.3225253004555143,
+            0.4282934489505063
+          ]
+        },
+        {
+          "name": "rest-1000000-minus-500000",
+          "scenario": 3,
+          "covered": 19995,
+          "draws": 20000,
+          "coverage": 0.99975,
+          "exact_one_sided99_lower": 0.9993447086694351,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.21182389173022698,
+          "clipped_width_quantiles": [
+            0.2919228723449881,
+            0.42364778346045395,
+            0.5497057004115642
+          ]
+        },
+        {
+          "name": "uniform-1000000-minus-500000",
+          "scenario": 4,
+          "covered": 19994,
+          "draws": 20000,
+          "coverage": 0.9997,
+          "exact_one_sided99_lower": 0.9992716251440096,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.05316814917661189,
+          "clipped_width_quantiles": [
+            0.05807104206916047,
+            0.10633629835322378,
+            0.15390831281131714
+          ]
+        },
+        {
+          "name": "uniform-minus-heading-1000000",
+          "scenario": 5,
+          "covered": 19994,
+          "draws": 20000,
+          "coverage": 0.9997,
+          "exact_one_sided99_lower": 0.9992716251440096,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.02865503514574342,
+          "clipped_width_quantiles": [
+            0.03402530812606113,
+            0.057310070291486846,
+            0.07899916796603562
+          ]
+        },
+        {
+          "name": "uniform-minus-heading-500000",
+          "scenario": 6,
+          "covered": 19028,
+          "draws": 20000,
+          "coverage": 0.9514,
+          "exact_one_sided99_lower": 0.9477476461668549,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.04536611692439892,
+          "clipped_width_quantiles": [
+            0.03385744642324356,
+            0.09073223384879785,
+            0.14026990742842682
+          ]
+        },
+        {
+          "name": "uniform-minus-rest-1000000",
+          "scenario": 7,
+          "covered": 19770,
+          "draws": 20000,
+          "coverage": 0.9885,
+          "exact_one_sided99_lower": 0.9866216524559102,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.147037261941247,
+          "clipped_width_quantiles": [
+            0.18207799982689862,
+            0.2905805897290478,
+            0.39784652439925167
+          ]
+        },
+        {
+          "name": "uniform-minus-rest-500000",
+          "scenario": 8,
+          "covered": 19745,
+          "draws": 20000,
+          "coverage": 0.98725,
+          "exact_one_sided99_lower": 0.9852803911499926,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.18273186317137066,
+          "clipped_width_quantiles": [
+            0.22265795567353155,
+            0.35508329648579473,
+            0.46463910672116987
+          ]
+        }
+      ],
+      "interval_action": "conditional_calibrated_pointwise_intervals_with_transfer_warning"
+    },
+    {
+      "family": 2,
+      "name": "conditional_gate_capture",
+      "passed": true,
+      "critical": 8.454692233177777,
+      "fitted_critical": 8.454692233177777,
+      "eligible_scenarios": 72,
+      "structurally_ineligible": [],
+      "validation": [
+        {
+          "name": "heading-1000000-bin000-015",
+          "scenario": 0,
+          "covered": 19939,
+          "draws": 20000,
+          "coverage": 0.99695,
+          "exact_one_sided99_lower": 0.9959134625636625,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.011641557287771772,
+          "clipped_width_quantiles": [
+            0.005434543358254995,
+            0.01464032833100598,
+            0.024711180973985634
+          ]
+        },
+        {
+          "name": "heading-1000000-bin015-030",
+          "scenario": 1,
+          "covered": 19940,
+          "draws": 20000,
+          "coverage": 0.997,
+          "exact_one_sided99_lower": 0.9959708408735501,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.010577261049216791,
+          "clipped_width_quantiles": [
+            0.00621856238053724,
+            0.013537639301838766,
+            0.02107596047184889
+          ]
+        },
+        {
+          "name": "heading-1000000-bin030-045",
+          "scenario": 2,
+          "covered": 19933,
+          "draws": 20000,
+          "coverage": 0.99665,
+          "exact_one_sided99_lower": 0.9955704052345232,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.01030455143235379,
+          "clipped_width_quantiles": [
+            0.004591022762122044,
+            0.012749119513806695,
+            0.02282511193359989
+          ]
+        },
+        {
+          "name": "heading-1000000-bin045-060",
+          "scenario": 3,
+          "covered": 19981,
+          "draws": 20000,
+          "coverage": 0.99905,
+          "exact_one_sided99_lower": 0.9984082428438467,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.007358881848746725,
+          "clipped_width_quantiles": [
+            0.004658752373004849,
+            0.009511440473427002,
+            0.015244455984932914
+          ]
+        },
+        {
+          "name": "heading-1000000-bin060-075",
+          "scenario": 4,
+          "covered": 19932,
+          "draws": 20000,
+          "coverage": 0.9966,
+          "exact_one_sided99_lower": 0.9955134190410815,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.005978190210855203,
+          "clipped_width_quantiles": [
+            0.0036784709355835834,
+            0.007684980532999042,
+            0.012288638659951806
+          ]
+        },
+        {
+          "name": "heading-1000000-bin075-090",
+          "scenario": 5,
+          "covered": 19979,
+          "draws": 20000,
+          "coverage": 0.99895,
+          "exact_one_sided99_lower": 0.9982828356904389,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.004525268210550479,
+          "clipped_width_quantiles": [
+            0.003085173252740564,
+            0.005864295873578285,
+            0.009265988907549982
+          ]
+        },
+        {
+          "name": "heading-1000000-bin090-105",
+          "scenario": 6,
+          "covered": 19993,
+          "draws": 20000,
+          "coverage": 0.99965,
+          "exact_one_sided99_lower": 0.9992001818137225,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.004517169239840017,
+          "clipped_width_quantiles": [
+            0.0034686910081122347,
+            0.0060047008988382555,
+            0.009175361908327684
+          ]
+        },
+        {
+          "name": "heading-1000000-bin105-120",
+          "scenario": 7,
+          "covered": 19997,
+          "draws": 20000,
+          "coverage": 0.99985,
+          "exact_one_sided99_lower": 0.9994978325781669,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.005348868874090882,
+          "clipped_width_quantiles": [
+            0.004203704713881801,
+            0.007111146134753721,
+            0.010722992998192836
+          ]
+        },
+        {
+          "name": "heading-1000000-bin120-135",
+          "scenario": 8,
+          "covered": 19970,
+          "draws": 20000,
+          "coverage": 0.9985,
+          "exact_one_sided99_lower": 0.9977308357967934,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0038449373666446544,
+          "clipped_width_quantiles": [
+            0.0025835068588527187,
+            0.004815433378089595,
+            0.007732274082020279
+          ]
+        },
+        {
+          "name": "heading-1000000-bin135-150",
+          "scenario": 9,
+          "covered": 19996,
+          "draws": 20000,
+          "coverage": 0.9998,
+          "exact_one_sided99_lower": 0.9994198790231182,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.007770817257391788,
+          "clipped_width_quantiles": [
+            0.006257323825016453,
+            0.010185090548607612,
+            0.01504241641508281
+          ]
+        },
+        {
+          "name": "heading-1000000-bin150-165",
+          "scenario": 10,
+          "covered": 19990,
+          "draws": 20000,
+          "coverage": 0.9995,
+          "exact_one_sided99_lower": 0.9989930214273788,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.023296789802226367,
+          "clipped_width_quantiles": [
+            0.018599006175571874,
+            0.03132433064783868,
+            0.04513367918196012
+          ]
+        },
+        {
+          "name": "heading-1000000-bin165-180",
+          "scenario": 11,
+          "covered": 19841,
+          "draws": 20000,
+          "coverage": 0.99205,
+          "exact_one_sided99_lower": 0.9904632227137392,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.10608182860626103,
+          "clipped_width_quantiles": [
+            0.03723253648554012,
+            0.1308532087017676,
+            0.24206218249384057
+          ]
+        },
+        {
+          "name": "heading-500000-bin000-015",
+          "scenario": 12,
+          "covered": 19962,
+          "draws": 20000,
+          "coverage": 0.9981,
+          "exact_one_sided99_lower": 0.9972522153389498,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.00212062940880619,
+          "clipped_width_quantiles": [
+            0.0012606827129033494,
+            0.0025438124504081894,
+            0.004174591682169082
+          ]
+        },
+        {
+          "name": "heading-500000-bin015-030",
+          "scenario": 13,
+          "covered": 19873,
+          "draws": 20000,
+          "coverage": 0.99365,
+          "exact_one_sided99_lower": 0.9922166016697564,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.00239734986962819,
+          "clipped_width_quantiles": [
+            0.001284352369274483,
+            0.002883211836893884,
+            0.005040877636946333
+          ]
+        },
+        {
+          "name": "heading-500000-bin030-045",
+          "scenario": 14,
+          "covered": 19692,
+          "draws": 20000,
+          "coverage": 0.9846,
+          "exact_one_sided99_lower": 0.9824512099520849,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0020549598434363493,
+          "clipped_width_quantiles": [
+            0.0009214492134377416,
+            0.002386079411676678,
+            0.0043516495336150705
+          ]
+        },
+        {
+          "name": "heading-500000-bin045-060",
+          "scenario": 15,
+          "covered": 19944,
+          "draws": 20000,
+          "coverage": 0.9972,
+          "exact_one_sided99_lower": 0.996200984888217,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0021461767973460703,
+          "clipped_width_quantiles": [
+            0.0012810823622643353,
+            0.0026032838560163807,
+            0.004371500507873238
+          ]
+        },
+        {
+          "name": "heading-500000-bin060-075",
+          "scenario": 16,
+          "covered": 19953,
+          "draws": 20000,
+          "coverage": 0.99765,
+          "exact_one_sided99_lower": 0.9967229920825583,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0019237793704698206,
+          "clipped_width_quantiles": [
+            0.0011868744422964261,
+            0.0023645875240694836,
+            0.0038609543153801822
+          ]
+        },
+        {
+          "name": "heading-500000-bin075-090",
+          "scenario": 17,
+          "covered": 19949,
+          "draws": 20000,
+          "coverage": 0.99745,
+          "exact_one_sided99_lower": 0.9964902132668542,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0023942358597110087,
+          "clipped_width_quantiles": [
+            0.0014250594310111831,
+            0.0029550271390353378,
+            0.004848583254897281
+          ]
+        },
+        {
+          "name": "heading-500000-bin090-105",
+          "scenario": 18,
+          "covered": 19936,
+          "draws": 20000,
+          "coverage": 0.9968,
+          "exact_one_sided99_lower": 0.9957416821230596,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.00224111543255518,
+          "clipped_width_quantiles": [
+            0.001100262539317254,
+            0.002718292011147927,
+            0.005068494645809923
+          ]
+        },
+        {
+          "name": "heading-500000-bin105-120",
+          "scenario": 19,
+          "covered": 19853,
+          "draws": 20000,
+          "coverage": 0.99265,
+          "exact_one_sided99_lower": 0.991118716248443,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0028005937874360236,
+          "clipped_width_quantiles": [
+            0.0011749690271601442,
+            0.0033721620612187087,
+            0.0061809416106552596
+          ]
+        },
+        {
+          "name": "heading-500000-bin120-135",
+          "scenario": 20,
+          "covered": 19970,
+          "draws": 20000,
+          "coverage": 0.9985,
+          "exact_one_sided99_lower": 0.9977308357967934,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.00351717645758988,
+          "clipped_width_quantiles": [
+            0.0023502041828367013,
+            0.004388519355484399,
+            0.006970348770352846
+          ]
+        },
+        {
+          "name": "heading-500000-bin135-150",
+          "scenario": 21,
+          "covered": 19992,
+          "draws": 20000,
+          "coverage": 0.9996,
+          "exact_one_sided99_lower": 0.9991300718824643,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.006659300326622978,
+          "clipped_width_quantiles": [
+            0.005152630143724468,
+            0.008639256762139724,
+            0.012968738045531374
+          ]
+        },
+        {
+          "name": "heading-500000-bin150-165",
+          "scenario": 22,
+          "covered": 19998,
+          "draws": 20000,
+          "coverage": 0.9999,
+          "exact_one_sided99_lower": 0.9995797699586394,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.02060279430937697,
+          "clipped_width_quantiles": [
+            0.018211323632243342,
+            0.028091889407128756,
+            0.04001995913115397
+          ]
+        },
+        {
+          "name": "heading-500000-bin165-180",
+          "scenario": 23,
+          "covered": 20000,
+          "draws": 20000,
+          "coverage": 1.0,
+          "exact_one_sided99_lower": 0.9997697679981565,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.04906057465133751,
+          "clipped_width_quantiles": [
+            0.04169398612860784,
+            0.06875780344472204,
+            0.1010492798296903
+          ]
+        },
+        {
+          "name": "rest-1000000-bin000-015",
+          "scenario": 24,
+          "covered": 19357,
+          "draws": 20000,
+          "coverage": 0.96785,
+          "exact_one_sided99_lower": 0.964829418486796,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.003809738019737723,
+          "clipped_width_quantiles": [
+            0.0009891023267420695,
+            0.004443354996808424,
+            0.008828671020841127
+          ]
+        },
+        {
+          "name": "rest-1000000-bin015-030",
+          "scenario": 25,
+          "covered": 19847,
+          "draws": 20000,
+          "coverage": 0.99235,
+          "exact_one_sided99_lower": 0.9907906919964071,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0031566738656735468,
+          "clipped_width_quantiles": [
+            0.0016257183763566552,
+            0.00377769546817186,
+            0.00678214365082752
+          ]
+        },
+        {
+          "name": "rest-1000000-bin030-045",
+          "scenario": 26,
+          "covered": 18956,
+          "draws": 20000,
+          "coverage": 0.9478,
+          "exact_one_sided99_lower": 0.9440267063882852,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.034065251772302345,
+          "clipped_width_quantiles": [
+            0.006490226205097216,
+            0.040199203430321184,
+            0.07721468899941074
+          ]
+        },
+        {
+          "name": "rest-1000000-bin045-060",
+          "scenario": 27,
+          "covered": 19230,
+          "draws": 20000,
+          "coverage": 0.9615,
+          "exact_one_sided99_lower": 0.9582176609557318,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0959283867139594,
+          "clipped_width_quantiles": [
+            0.022730392912342422,
+            0.11456282186858618,
+            0.21181733808767295
+          ]
+        },
+        {
+          "name": "rest-1000000-bin060-075",
+          "scenario": 28,
+          "covered": 19979,
+          "draws": 20000,
+          "coverage": 0.99895,
+          "exact_one_sided99_lower": 0.9982828356904389,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.15728051944697277,
+          "clipped_width_quantiles": [
+            0.1279674405762411,
+            0.21482375024193512,
+            0.3160912656884534
+          ]
+        },
+        {
+          "name": "rest-1000000-bin075-090",
+          "scenario": 29,
+          "covered": 20000,
+          "draws": 20000,
+          "coverage": 1.0,
+          "exact_one_sided99_lower": 0.9997697679981565,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.28442938104423865,
+          "clipped_width_quantiles": [
+            0.309692368545664,
+            0.43059213038520305,
+            0.5632630132669489
+          ]
+        },
+        {
+          "name": "rest-1000000-bin090-105",
+          "scenario": 30,
+          "covered": 20000,
+          "draws": 20000,
+          "coverage": 1.0,
+          "exact_one_sided99_lower": 0.9997697679981565,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.3932239135006175,
+          "clipped_width_quantiles": [
+            0.5167500539167151,
+            0.6659420586428412,
+            0.8209952640784676
+          ]
+        },
+        {
+          "name": "rest-1000000-bin105-120",
+          "scenario": 31,
+          "covered": 20000,
+          "draws": 20000,
+          "coverage": 1.0,
+          "exact_one_sided99_lower": 0.9997697679981565,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.4580774872436424,
+          "clipped_width_quantiles": [
+            0.7254895063962875,
+            0.872413894512865,
+            1.0
+          ]
+        },
+        {
+          "name": "rest-1000000-bin120-135",
+          "scenario": 32,
+          "covered": 19998,
+          "draws": 20000,
+          "coverage": 0.9999,
+          "exact_one_sided99_lower": 0.9995797699586394,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.5391638368613212,
+          "clipped_width_quantiles": [
+            0.7416752655172305,
+            0.9622928496394212,
+            1.0
+          ]
+        },
+        {
+          "name": "rest-1000000-bin135-150",
+          "scenario": 33,
+          "covered": 19990,
+          "draws": 20000,
+          "coverage": 0.9995,
+          "exact_one_sided99_lower": 0.9989930214273788,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.6093653400935748,
+          "clipped_width_quantiles": [
+            0.6365721697660897,
+            0.9429655263434014,
+            1.0
+          ]
+        },
+        {
+          "name": "rest-1000000-bin150-165",
+          "scenario": 34,
+          "covered": 19959,
+          "draws": 20000,
+          "coverage": 0.99795,
+          "exact_one_sided99_lower": 0.9970748690262256,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.6093861360334898,
+          "clipped_width_quantiles": [
+            0.5742692038373287,
+            0.8849619254376464,
+            1.0
+          ]
+        },
+        {
+          "name": "rest-1000000-bin165-180",
+          "scenario": 35,
+          "covered": 19987,
+          "draws": 20000,
+          "coverage": 0.99935,
+          "exact_one_sided99_lower": 0.9987933802052983,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.6013865664486425,
+          "clipped_width_quantiles": [
+            0.6850275571353771,
+            0.8940790479712519,
+            1.0
+          ]
+        },
+        {
+          "name": "rest-500000-bin000-015",
+          "scenario": 36,
+          "covered": 19921,
+          "draws": 20000,
+          "coverage": 0.99605,
+          "exact_one_sided99_lower": 0.9948897233399915,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.022349054501667465,
+          "clipped_width_quantiles": [
+            0.012798496691542139,
+            0.02859162463995185,
+            0.045215475808348095
+          ]
+        },
+        {
+          "name": "rest-500000-bin015-030",
+          "scenario": 37,
+          "covered": 19866,
+          "draws": 20000,
+          "coverage": 0.9933,
+          "exact_one_sided99_lower": 0.9918315057565107,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.02738384991437965,
+          "clipped_width_quantiles": [
+            0.011720623593676044,
+            0.033861439833510976,
+            0.05719477855913456
+          ]
+        },
+        {
+          "name": "rest-500000-bin030-045",
+          "scenario": 38,
+          "covered": 19916,
+          "draws": 20000,
+          "coverage": 0.9958,
+          "exact_one_sided99_lower": 0.9946079334351396,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.04092577896084324,
+          "clipped_width_quantiles": [
+            0.018801341874201266,
+            0.05088267297596205,
+            0.08831904846387316
+          ]
+        },
+        {
+          "name": "rest-500000-bin045-060",
+          "scenario": 39,
+          "covered": 19846,
+          "draws": 20000,
+          "coverage": 0.9923,
+          "exact_one_sided99_lower": 0.9907360761095398,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.09385960510567945,
+          "clipped_width_quantiles": [
+            0.05748925727372932,
+            0.12059940883242404,
+            0.18893017486635985
+          ]
+        },
+        {
+          "name": "rest-500000-bin060-075",
+          "scenario": 40,
+          "covered": 19976,
+          "draws": 20000,
+          "coverage": 0.9988,
+          "exact_one_sided99_lower": 0.9980968227619849,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.16328079748355956,
+          "clipped_width_quantiles": [
+            0.12717969353885653,
+            0.22150424942448077,
+            0.3299503144304171
+          ]
+        },
+        {
+          "name": "rest-500000-bin075-090",
+          "scenario": 41,
+          "covered": 20000,
+          "draws": 20000,
+          "coverage": 1.0,
+          "exact_one_sided99_lower": 0.9997697679981565,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.26054646158899264,
+          "clipped_width_quantiles": [
+            0.27493457826707174,
+            0.39482892095761873,
+            0.5268604498334399
+          ]
+        },
+        {
+          "name": "rest-500000-bin090-105",
+          "scenario": 42,
+          "covered": 19999,
+          "draws": 20000,
+          "coverage": 0.99995,
+          "exact_one_sided99_lower": 0.9996681291794273,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.3778195336932896,
+          "clipped_width_quantiles": [
+            0.5314198888219687,
+            0.6539546407411789,
+            0.7635207337045923
+          ]
+        },
+        {
+          "name": "rest-500000-bin105-120",
+          "scenario": 43,
+          "covered": 20000,
+          "draws": 20000,
+          "coverage": 1.0,
+          "exact_one_sided99_lower": 0.9997697679981565,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.4898575932588204,
+          "clipped_width_quantiles": [
+            0.761290117904554,
+            0.9126177279140915,
+            1.0
+          ]
+        },
+        {
+          "name": "rest-500000-bin120-135",
+          "scenario": 44,
+          "covered": 20000,
+          "draws": 20000,
+          "coverage": 1.0,
+          "exact_one_sided99_lower": 0.9997697679981565,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.5398178474771647,
+          "clipped_width_quantiles": [
+            0.8050442076316603,
+            0.988689424545536,
+            1.0
+          ]
+        },
+        {
+          "name": "rest-500000-bin135-150",
+          "scenario": 45,
+          "covered": 20000,
+          "draws": 20000,
+          "coverage": 1.0,
+          "exact_one_sided99_lower": 0.9997697679981565,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.6081051325583019,
+          "clipped_width_quantiles": [
+            0.8289716373938549,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "rest-500000-bin150-165",
+          "scenario": 46,
+          "covered": 19997,
+          "draws": 20000,
+          "coverage": 0.99985,
+          "exact_one_sided99_lower": 0.9994978325781669,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.6960344166470043,
+          "clipped_width_quantiles": [
+            0.8378083944861696,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "rest-500000-bin165-180",
+          "scenario": 47,
+          "covered": 19985,
+          "draws": 20000,
+          "coverage": 0.99925,
+          "exact_one_sided99_lower": 0.9986632482450248,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.7271364138654435,
+          "clipped_width_quantiles": [
+            0.7370156850018523,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin000-015",
+          "scenario": 48,
+          "covered": 19820,
+          "draws": 20000,
+          "coverage": 0.991,
+          "exact_one_sided99_lower": 0.9893210309315641,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.007869875355887904,
+          "clipped_width_quantiles": [
+            0.0030873559339267,
+            0.00968380142339953,
+            0.017048195566015726
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin015-030",
+          "scenario": 49,
+          "covered": 19937,
+          "draws": 20000,
+          "coverage": 0.99685,
+          "exact_one_sided99_lower": 0.9957988845829184,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.00925806746496213,
+          "clipped_width_quantiles": [
+            0.003926748952506609,
+            0.011588130301146748,
+            0.01948702121197721
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin030-045",
+          "scenario": 50,
+          "covered": 19878,
+          "draws": 20000,
+          "coverage": 0.9939,
+          "exact_one_sided99_lower": 0.9924922748683942,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.008363208843883505,
+          "clipped_width_quantiles": [
+            0.003998675301014482,
+            0.01032966715421757,
+            0.01770624198386241
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin045-060",
+          "scenario": 51,
+          "covered": 19789,
+          "draws": 20000,
+          "coverage": 0.98945,
+          "exact_one_sided99_lower": 0.9876445009353758,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0075505848421556394,
+          "clipped_width_quantiles": [
+            0.0027905123752006654,
+            0.009309459912055229,
+            0.01575084156044907
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin060-075",
+          "scenario": 52,
+          "covered": 19743,
+          "draws": 20000,
+          "coverage": 0.98715,
+          "exact_one_sided99_lower": 0.9851732950158265,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.007846113250098704,
+          "clipped_width_quantiles": [
+            0.0030471688061041724,
+            0.009770246182652265,
+            0.016344452182223648
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin075-090",
+          "scenario": 53,
+          "covered": 19873,
+          "draws": 20000,
+          "coverage": 0.99365,
+          "exact_one_sided99_lower": 0.9922166016697564,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.0066385926111163125,
+          "clipped_width_quantiles": [
+            0.002786144836916399,
+            0.008329542519151745,
+            0.013865949755238022
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin090-105",
+          "scenario": 54,
+          "covered": 19901,
+          "draws": 20000,
+          "coverage": 0.99505,
+          "exact_one_sided99_lower": 0.9937678852784303,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.006886624596061274,
+          "clipped_width_quantiles": [
+            0.0030464132744607852,
+            0.008677287148226687,
+            0.0146574758923155
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin105-120",
+          "scenario": 55,
+          "covered": 19969,
+          "draws": 20000,
+          "coverage": 0.99845,
+          "exact_one_sided99_lower": 0.9976704879649028,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.005652615215877463,
+          "clipped_width_quantiles": [
+            0.003577189121339269,
+            0.007236826587022183,
+            0.01134635635982955
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin120-135",
+          "scenario": 56,
+          "covered": 19946,
+          "draws": 20000,
+          "coverage": 0.9973,
+          "exact_one_sided99_lower": 0.9963164586514585,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.007469757049045259,
+          "clipped_width_quantiles": [
+            0.004444909169787686,
+            0.009448102760689026,
+            0.015140636705706739
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin135-150",
+          "scenario": 57,
+          "covered": 19981,
+          "draws": 20000,
+          "coverage": 0.99905,
+          "exact_one_sided99_lower": 0.9984082428438467,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.010644192302627808,
+          "clipped_width_quantiles": [
+            0.006687149610622784,
+            0.01367089830169449,
+            0.022975304243999017
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin150-165",
+          "scenario": 58,
+          "covered": 19993,
+          "draws": 20000,
+          "coverage": 0.99965,
+          "exact_one_sided99_lower": 0.9992001818137225,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.02143966002548776,
+          "clipped_width_quantiles": [
+            0.014221755857304147,
+            0.027873463948220767,
+            0.0461426491116021
+          ]
+        },
+        {
+          "name": "uniform-1000000-bin165-180",
+          "scenario": 59,
+          "covered": 19956,
+          "draws": 20000,
+          "coverage": 0.9978,
+          "exact_one_sided99_lower": 0.9968984931738872,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.03288357008445281,
+          "clipped_width_quantiles": [
+            0.019250308623928753,
+            0.0417379416133567,
+            0.06800166832947874
+          ]
+        },
+        {
+          "name": "uniform-500000-bin000-015",
+          "scenario": 60,
+          "covered": 19906,
+          "draws": 20000,
+          "coverage": 0.9953,
+          "exact_one_sided99_lower": 0.9940470862396684,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.015159346724515653,
+          "clipped_width_quantiles": [
+            0.007654549288507484,
+            0.019075996353412616,
+            0.0318418887156624
+          ]
+        },
+        {
+          "name": "uniform-500000-bin015-030",
+          "scenario": 61,
+          "covered": 19856,
+          "draws": 20000,
+          "coverage": 0.9928,
+          "exact_one_sided99_lower": 0.9912829469379174,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.014837487895911983,
+          "clipped_width_quantiles": [
+            0.008029256933231855,
+            0.018716361099721746,
+            0.030494977277523275
+          ]
+        },
+        {
+          "name": "uniform-500000-bin030-045",
+          "scenario": 62,
+          "covered": 19874,
+          "draws": 20000,
+          "coverage": 0.9937,
+          "exact_one_sided99_lower": 0.99227169474,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.014174862171955627,
+          "clipped_width_quantiles": [
+            0.0063002742942757815,
+            0.017580119156494156,
+            0.02990921853188757
+          ]
+        },
+        {
+          "name": "uniform-500000-bin045-060",
+          "scenario": 63,
+          "covered": 19826,
+          "draws": 20000,
+          "coverage": 0.9913,
+          "exact_one_sided99_lower": 0.9896467825440058,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.013032502645530412,
+          "clipped_width_quantiles": [
+            0.006170343464744788,
+            0.016236610145441588,
+            0.027056014032204027
+          ]
+        },
+        {
+          "name": "uniform-500000-bin060-075",
+          "scenario": 64,
+          "covered": 19825,
+          "draws": 20000,
+          "coverage": 0.99125,
+          "exact_one_sided99_lower": 0.9895924593808575,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.013201921576628221,
+          "clipped_width_quantiles": [
+            0.005042202473615443,
+            0.016185576921794398,
+            0.028068478305735372
+          ]
+        },
+        {
+          "name": "uniform-500000-bin075-090",
+          "scenario": 65,
+          "covered": 19728,
+          "draws": 20000,
+          "coverage": 0.9864,
+          "exact_one_sided99_lower": 0.9843709648463268,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.01432135788121535,
+          "clipped_width_quantiles": [
+            0.005510456571130607,
+            0.01747263562363538,
+            0.029921662306431052
+          ]
+        },
+        {
+          "name": "uniform-500000-bin090-105",
+          "scenario": 66,
+          "covered": 19724,
+          "draws": 20000,
+          "coverage": 0.9862,
+          "exact_one_sided99_lower": 0.9841572654989179,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.012443267962263613,
+          "clipped_width_quantiles": [
+            0.004196221722904581,
+            0.015106164755568752,
+            0.026443354706503712
+          ]
+        },
+        {
+          "name": "uniform-500000-bin105-120",
+          "scenario": 67,
+          "covered": 19919,
+          "draws": 20000,
+          "coverage": 0.99595,
+          "exact_one_sided99_lower": 0.994776889604323,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.008892030190057146,
+          "clipped_width_quantiles": [
+            0.004920129192889461,
+            0.011224863658192308,
+            0.018965191689904
+          ]
+        },
+        {
+          "name": "uniform-500000-bin120-135",
+          "scenario": 68,
+          "covered": 19954,
+          "draws": 20000,
+          "coverage": 0.9977,
+          "exact_one_sided99_lower": 0.9967814005125505,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.004620665819509449,
+          "clipped_width_quantiles": [
+            0.003021547016742493,
+            0.0057774959581119445,
+            0.009090548563641014
+          ]
+        },
+        {
+          "name": "uniform-500000-bin135-150",
+          "scenario": 69,
+          "covered": 19979,
+          "draws": 20000,
+          "coverage": 0.99895,
+          "exact_one_sided99_lower": 0.9982828356904389,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.006661786127957283,
+          "clipped_width_quantiles": [
+            0.004697903495155614,
+            0.008468242499504453,
+            0.012996524297623584
+          ]
+        },
+        {
+          "name": "uniform-500000-bin150-165",
+          "scenario": 70,
+          "covered": 19998,
+          "draws": 20000,
+          "coverage": 0.9999,
+          "exact_one_sided99_lower": 0.9995797699586394,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.012973885567591296,
+          "clipped_width_quantiles": [
+            0.009979587690276936,
+            0.01675264832116996,
+            0.025818769655882885
+          ]
+        },
+        {
+          "name": "uniform-500000-bin165-180",
+          "scenario": 71,
+          "covered": 19984,
+          "draws": 20000,
+          "coverage": 0.9992,
+          "exact_one_sided99_lower": 0.9985988988003112,
+          "undefined_draws": 0,
+          "passed": true,
+          "median_unclipped_halfwidth": 0.013813400569006984,
+          "clipped_width_quantiles": [
+            0.009392067050653364,
+            0.01708773686141285,
+            0.027136445208147727
+          ]
+        }
+      ],
+      "interval_action": "conditional_calibrated_pointwise_intervals_with_transfer_warning"
+    }
+  ],
+  "scope": "Conditional resampled existing finite empirical product data; DOES NOT validate the future crossed-block design.",
+  "new_training": 0,
+  "new_rollouts": 0,
+  "final_test_accessed": false,
+  "retuning_attempts": 0
+}
